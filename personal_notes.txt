@@ -1,0 +1,16 @@
+TP 2:
+
+QUESTIONS: Why two times more without u? Intuitively, that's logic, but how does this relate to area laws - I thought gap meant less scaling with L, and then what is the gap that is meant? Because the Mott gap is larger for larger U. Also, why do even and odd sites have different values?
+
+Friedel oscillations - with open boundary conditions
+
+Bosonization?
+
+classify excitations of many body spectrum on different types; excitations associated to adding particles, spin excitations: you change spins of particles but don't add particles 
+
+charge part is gapful, spin part is gapless - c gives the number of gapped parts, free fermions are gapless, and we have two fermion chains - sectors in the spectrum, c (central charge) counts how many are gapless
+
+Extra Problem:
+
+charge gap already done
+spin gap! in DMRG -- flip one of the spins, in the Neel vector (i.e. in the ansatz), only one, minimal change in Ansatz, should scale like 1/L
